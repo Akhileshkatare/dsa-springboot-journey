@@ -22,6 +22,11 @@ public class StudentController {
         return repo.findAll();
     }
 
+    @GetMapping("/hello")
+    public String hello() {
+        return "Day 1 started 🚀";
+    }
+
     // New formatted endpoint
     @GetMapping("/formatted")
     public String getStudentsFormatted() {
